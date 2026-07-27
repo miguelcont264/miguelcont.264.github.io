@@ -12,7 +12,24 @@
     <meta property="og:site_name" content="Portafolio Miguel Contreras">
     <meta property="og:locale" content="es_GT">
 
+<style>
+        form {
+            width: 400px;
+            margin-left: auto;
+            margin-right: 50px;
+        }
 
+
+         .contacto {
+        width: 400px;
+        margin-left: auto;
+        margin-right: 50px;
+        }
+
+           .contacto h2 {
+          text-align: center;
+         }
+    </style>
 
 
 </head>
@@ -30,13 +47,35 @@
          </ul>
     </nav>
 </header>
-<main></main>
+
 <section></section>
 <section></section>
 <footer></footer>
 
 <h1> Miguel David Contreras Jacinto</h1>
 <img src="./imagen/dino.png">
+
+<div class="contacto">
+   <h2>Contacto</h2>
+</div>
+       <form autocomplete ="off" >
+        <div>
+            <label for ="studentcarnet">Nombre Completo</label>  
+            <input type ="text"  id="studentcarnet" placeholder="Eje: Juan Perez " required/>
+        </div>
+        <div>
+            <label for ="studentname">Corero Electronico</label>  
+            <input type ="text"  id="studentname" placeholder="Eje: Ejemplo@gmail.com" required/>
+        </div>
+        <div>
+            <label for ="studentage">Mensaje</label>  
+            <textarea name="mensaje" ></textarea>
+             
+         </div>
+
+        <input type ="submit" values ="enviar "/>
+       </form>
+
 <script >
     console.log("Hola mundo")
 </script>

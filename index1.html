@@ -1,0 +1,44 @@
+<html lang ="es">
+ <head>
+    <title>Inscrigcion a equipo | 8vo ciclo sistemas</title>
+    <style>
+        :root {--black-bg: #000; --withe-cl: #fff; }
+     main{background-color: red}
+     main{background-color: blue}
+     form { display : flex; gap: 16px; flex-direction: column;}
+    </style>
+ </head>
+ <body>
+   <main id="m1" class "formulario">
+       <h1>Inscrigcion equipo 02-2026</h1>
+       <form autocomplete ="off" >
+        <div>
+            <label for ="studentcarnet"> Carnet de estudiante</label>  
+            <input type ="text"  id="studentcarnet" required/>
+        </div>
+        <div>
+            <label for ="studentname"> nombre de estudiante</label>  
+            <input type ="text"  id="studentname" required/>
+        </div>
+        <div>
+            <label for ="studentage"> año de nacimiento</label>  
+            <input type ="date"  id="studentage" required max ="2010-07-23"/>
+</div>
+<div>
+            <label for ="studenteamid"> seleccion de equipo</label>
+            <select id = "studenteamid">
+                <option value = "1"> FC barcelona </option>
+                <option value = "2"> Real Madrid </option>
+                
+                 
+            </select>
+</div>
+             <div>
+            <label for ="studentemail">correo</label>  
+            <input type ="text"  id="studentemail" required/>
+        </div>
+        <input type ="submit" values ="enviar "/>
+       </form>
+   </main>
+ </body>
+</html>
