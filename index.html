@@ -1,83 +1,169 @@
-<html lang = "es">
+<!DOCTYPE html>
+<html lang="es">
+
 <head>
-    <!---comentario-->
-<title> Inicio | Miguel contreras</title>
-<script></script>
-<meta name = "description" content="portafolio  personal para mostrar mis habilidas y destresaz en le desrrollo en diferentes Proyectos">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width">
 
-    <meta property="og:title" content="Miguel Contreras | Portafolio Personal">
+    <title> Inicio | Miguel Contreras</title>
+
+    <meta name="description" content="Portafolio de miguel Contreras">
+    <!-- open graph-->
+
+    <meta property="og:title" content="Portafolio de Miguel Contreras">
+    <meta property="og:description" content="Pagina web dedicada a mostrar la experiencia y proyectos destacados">
     <meta property="og:image" content="./imagen/dino2.png">
-    <meta property="og:url" content="https://tusitio.com/">
-    <meta property="og:type" content="website">
-    <meta property="og:site_name" content="Portafolio Miguel Contreras">
-    <meta property="og:locale" content="es_GT">
+    <meta property="og:image:alt" content="dinosaurio">
 
-<style>
-        form {
-            width: 400px;
-            margin-left: auto;
-            margin-right: 50px;
-        }
+    <!-- <link rel = "alternate" href="" hreflang="en-us">-->
 
+    <meta name="robots" content="index, follow">
+    <meta name="theme-color" content="#8f7ada">
 
-         .contacto {
-        width: 400px;
-        margin-left: auto;
-        margin-right: 50px;
-        }
-
-           .contacto h2 {
-          text-align: center;
-         }
-    </style>
-
+    <link rel="icon" type="image/png" href="./imagen/logo.png">
+    <link rel="stylesheet" href="style.css">
 
 </head>
 
-
 <body>
-<header> 
-         <a href="../"><img src="./imagen/dino2.png" alt="logo propio que indica xyz" width="100px" height="50px"></a>  
-    <nav>
-         <ul>
-            <li></li>
-            <li> Proyectos</li>
-            <li> Contacto </li>
+    <div class="layout">
+        <aside class="sidebar">
+            <ul class="sidebar_list">
+                <li class="sidebar_element sidebar_logo">
+                    <img src="./imagen/logo.png" alt="logo personal" class="logo">
+                </li>
 
-         </ul>
-    </nav>
-</header>
+                <li class="sidebar_element">
+                    <a href="#inicio">
+                        <img src="./imagen/icon's/home.svg" class="icon">
+                        <div class="sidebar_hidden">
+                            <p class="sidebar_text">Inicio</p>
+                        </div>
+                    </a>
+                </li>
 
-<section></section>
-<section></section>
-<footer></footer>
+                <li class="sidebar_element">
+                    <a href="#proyectos">
+                        <img src="./imagen/icon's/file.svg" class="icon">
+                        <div class="sidebar_hidden">
+                            <p class="sidebar_text">Proyectos</p>
+                        </div>
+                    </a>
+                </li>
 
-<h1> Miguel David Contreras Jacinto</h1>
-<img src="./imagen/dino.png">
+                <li class="sidebar_element">
+                    <a href="#Sobre mi">
+                        <img src="./imagen/icon's/home.svg" class="icon">
+                        <div class="sidebar_hidden">
+                            <p class="sidebar_text">Sobre mi</p>
+                        </div>
+                    </a>
+                </li>
 
-<div class="contacto">
-   <h2>Contacto</h2>
-</div>
-       <form autocomplete ="off" >
-        <div>
-            <label for ="studentcarnet">Nombre Completo</label>  
-            <input type ="text"  id="studentcarnet" placeholder="Eje: Juan Perez " required/>
-        </div>
-        <div>
-            <label for ="studentname">Corero Electronico</label>  
-            <input type ="text"  id="studentname" placeholder="Eje: Ejemplo@gmail.com" required/>
-        </div>
-        <div>
-            <label for ="studentage">Mensaje</label>  
-            <textarea name="mensaje" ></textarea>
-             
-         </div>
+                <li class="sidebar_element">
+                    <a href="#Tecnologia">
+                        <img src="./imagen/icon's/tools.svg" class="icon">
+                        <div class="sidebar_hidden">
+                            <p class="sidebar_text">Tecnologia</p>
+                        </div>
+                    </a>
+                </li>
 
-        <input type ="submit" values ="enviar "/>
-       </form>
+                <li class="sidebar_element">
+                    <img src="./imagen/icon's/menu_h.svg" class="icon">
+                    <div class="sidebar_hidden">
+                        <p class="sidebar_text">Configuración</p>
+                    </div>
+                </li>
 
-<script >
-    console.log("Hola mundo")
-</script>
+
+            </ul>
+        </aside>
+
+        <main>
+            <section class="inicio" id="inicio">
+                <article class="description  presentacion">
+                     <div class="contenido">
+                    <h1>Miguel Contreras</h1>
+                    <h3>Estudiante de <span class="impor">ingenieria es sistemas</span> </h3>
+                    <p> Apasionado por la tecnología y el<span class="impor"> desarrollo de soluciones
+                            innovadoras</span>.<br> Me interesa el
+                        diseño de software, la administración de sistemas <br> y la creación de herramientas que
+                        permitan optimizar procesos </p>
+
+
+                    <nav class="navegacion">
+                        <a href="https://github.com/miguelcont264" target="_self" rel="noreferrer" class=boton>
+                            <img src="./imagen/icon's/github_light.svg" alt="logo_gi" class="icon">
+                            GitHub</a>
+                        <a href="https://www.linkedin.com/feed/" target="_self" rel="noreferrer" class="boton">
+                            <img src="./imagen/icon's/linkedin.svg" alt="logo_gi" class="icon">
+                            Linkedln</a>
+                        <a href="mailto:mcontreras@miumg.edu.gt" class="boton">
+                            <img src="./imagen/icon's/question.svg" alt="logo personal" class="icon">
+                            correo </a>
+                    </nav>
+                    </div>
+
+                    <img src="./imagen/icon's/imagen.png" alt="logo personal" class="perfil">
+
+                </article>
+
+            </section>
+
+            <section id="proyectos" class="sec_proyecto">
+                <article class="description" class="">
+                    <h2>Proyectos</h2>
+                    <div class="proyectos_contenedor">
+
+                        <div class="proyecto">
+                            <h3>Compilador</h3>
+                            <img src="./imagen/compilador.png" alt="logo personal" class="img">
+                            <p>
+                                Desarrollo de un compilador utilizando Java y ANTLR,
+                                enfocado en el análisis léxico y sintáctico.
+                            </p>
+
+                            <a href="https://github.com/miguelcont264/Analizador-Lexico-y-sintactico" class="boton">Ver
+                                proyecto</a>
+                        </div>
+
+                        <div class="proyecto">
+                            <h3>Sistema de Taquilla</h3>
+                            <img src="./imagen/taquillas.png" alt="logo personal" class="ima">
+                            <p>
+                                Sistema para la gestión de películas, cines,
+                                horarios y venta de boletos.
+                            </p>
+
+                            <a href="https://github.com/DiegoSantizoS/ProyectoASIS22K26-TAQUILLA" class="boton">Ver
+                                proyecto</a>
+                        </div>
+
+                    </div>
+                </article>
+
+            </section>
+            <section id="Sobre mi" class="sec_sobre">
+                <article class="description">
+                    <h2>Sobre mi</h2>
+                </article>
+
+            </section>
+            <section id="Tecnologia" class="sec_tecnologia">
+                <article class="description">
+                    <h2>Tecnologias</h2>
+                </article>
+
+            </section>
+
+
+
+
+        </main>
+    </div>
+    <footer>
+    </footer>
 </body>
+
 </html>
